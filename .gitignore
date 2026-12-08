@@ -1,0 +1,44 @@
+# dependencies
+node_modules/
+
+# Generated native projects — this repo uses Expo's continuous native
+# generation, so android/ and ios/ are build outputs, not source.
+android/
+ios/
+
+# build output
+dist/
+build/
+web-build/
+.expo/
+*.apk
+*.aab
+
+# secrets — the Telegram bot token grants read access to the family's private
+# backup group. It is entered in the app's Settings screen at runtime and must
+# never be committed.
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+*.p8
+*.p12
+*.key
+google-services.json
+
+# the pilgrim's actual data — exports contain precise home and halt locations
+*.db
+*.db-wal
+*.db-shm
+narmadapath-*.json
+exports/
+
+# tooling noise
+.metro-health-check*
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+.DS_Store
+Thumbs.db
+*.log

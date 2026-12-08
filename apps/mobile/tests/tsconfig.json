@@ -1,0 +1,18 @@
+{
+  /**
+   * Tests run on Node's built-in runner with native TypeScript stripping, so
+   * they import source files with an explicit `.ts` extension and need Node's
+   * types rather than React Native's. That is incompatible enough with the app
+   * config to warrant its own project.
+   */
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "types": ["node"],
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+    "lib": ["ES2023"],
+    "jsx": "preserve"
+  },
+  "include": ["./**/*.ts"]
+}
